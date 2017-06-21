@@ -1,0 +1,1 @@
+The preliminary results for the dining philosophers case study are as follows:

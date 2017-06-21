@@ -1,14 +1,14 @@
 The preliminary results for the dining philosophers case study are as follows:
 
-| Experiment | Final Bound | Overall Time  | Refinement Steps |
-|:-----------|:-----------:|:-------------:|:---------------- |
-|     2      |             |               |                  |
-|     3      |             |               |                  |
-|     4      |             |               |                  |
-|     5      |             |               |                  |
-|     10     |             |               |                  |
-|     20     |             |               |                  |
-|     50     |             |               |                  |
+| Experiment  | Final Bound | Overall Time  | Refinement Steps |
+|:-----------:|:-----------:|-------------:|:---------------- |
+|     2       |      5      |      3381ms   |                  |
+|     3       |      8      |     11401ms   |                  |
+|     4       |             |               |                  |
+|     5       |             |               |                  |
+|     10      |             |               |                  |
+|     20      |             |               |                  |
+|     50      |             |               |                  |
 | 2 (Correct) |             |               |                  |
 | 3 (Correct) |             |               |                  |
 
@@ -51,7 +51,57 @@ Error path for not unknown formula with 2 predicates:
 ```
 
 ## 3 Philosophers
+| Predicates |   Bounds    | Overall Time  | Outcome |
+|:-----------|:-----------:|:-------------:|:------- |
+|     0      |    [0, 6]   |    3023ms     | Unknown |
+|     2      |    [6, 7]   |    3661ms     | Unknown |
+|     2      |    [7, 8]   |    4717ms     | True    |
 
+Error path for unknown formula with 0 predicates:
+```
+<0, 0, 0, >	--- 0 --->
+<2, 0, 0, >	--- 2 --->
+<2, 0, 2, >	--- 1 --->
+<2, 2, 2, >	--- 0 --->
+<3, 2, 2, >	--- 2 --->
+<3, 2, 2, >	--- 1 --->
+<3, 2, 2, >
+```
+Error path for unknown formula with 2 predicates:
+```
+<0, 0, 0, (a = -1)=t, (b = -1)=t>	--- 2 --->
+<0, 0, 2, (a = -1)=t, (b = -1)=t>	--- 1 --->
+<0, 2, 2, (a = -1)=t, (b = -1)=t>	--- 0 --->
+<2, 2, 2, (a = -1)=t, (b = -1)=t>	--- 1 --->
+<2, 3, 2, (a = -1)=t, (b = -1)=f>	--- 0 --->
+<3, 3, 2, (a = -1)=f, (b = -1)=f>	--- 2 --->
+<3, 3, 2, (a = -1)=f, (b = -1)=f>	--- 1 --->
+<3, 3, 2, (a = -1)=f, (b = -1)=f>
+```
+Error path for unknown formula with 3 predicates:
+```
+<0, 0, 0, (a = -1)=t, (b = -1)=t, (c = -1)=t>	--- 1 --->
+<0, 2, 0, (a = -1)=t, (b = -1)=t, (c = -1)=t>	--- 0 --->
+<2, 2, 0, (a = -1)=t, (b = -1)=t, (c = -1)=t>	--- 2 --->
+<2, 2, 2, (a = -1)=t, (b = -1)=t, (c = -1)=t>	--- 2 --->
+<2, 2, 3, (a = -1)=t, (b = -1)=t, (c = -1)=f>	--- 1 --->
+<2, 3, 3, (a = -1)=t, (b = -1)=f, (c = -1)=f>	--- 0 --->
+<3, 3, 3, (a = -1)=f, (b = -1)=f, (c = -1)=f>	--- 1 --->
+<3, 3, 3, (a = -1)=f, (b = -1)=f, (c = -1)=f>	--- 2 --->
+<3, 3, 3, (a = -1)=f, (b = -1)=f, (c = -1)=f>
+```
+Error path for not unknown formula with 3 predicates:
+```
+<0, 0, 0, (a = -1)=t, (b = -1)=t, (c = -1)=t>	--- 2 --->
+<0, 0, 2, (a = -1)=t, (b = -1)=t, (c = -1)=t>	--- 1 --->
+<0, 2, 2, (a = -1)=t, (b = -1)=t, (c = -1)=t>	--- 2 --->
+<0, 2, 3, (a = -1)=t, (b = -1)=t, (c = -1)=f>	--- 0 --->
+<2, 2, 3, (a = -1)=t, (b = -1)=t, (c = -1)=f>	--- 1 --->
+<2, 3, 3, (a = -1)=t, (b = -1)=f, (c = -1)=f>	--- 0 --->
+<3, 3, 3, (a = -1)=f, (b = -1)=f, (c = -1)=f>	--- 1 --->
+<3, 3, 3, (a = -1)=f, (b = -1)=f, (c = -1)=f>	--- 2 --->
+<3, 3, 3, (a = -1)=f, (b = -1)=f, (c = -1)=f>
+```
 
 ## 4 Philosophers
 
@@ -74,7 +124,7 @@ Error path for not unknown formula with 2 predicates:
 | Predicates |   Bounds    | Overall Time  | Outcome |
 |:-----------|:-----------:|:-------------:|:------- |
 |     0      |    [0, 4]   |    1431ms     | Unknown |
-|     2      |    [4, 64   |    --ms       | False   |
+|     2      |   [0, 64]   |    --ms       | False   |
 
 Error path for unknown formula with 0 predicates:
 ```
@@ -87,4 +137,18 @@ Error path for unknown formula with 0 predicates:
 
 ## 3 Philosophers (Correct)
 
+| Predicates |   Bounds    | Overall Time  | Outcome |
+|:-----------|:-----------:|:-------------:|:------- |
+|     0      |    [0, 6]   |    2867ms     | Unknown |
+|     2      |   [6, ]   |    --ms       | -- |
 
+Error path for unknown formula with 0 predicates:
+```
+<0, 0, 0, >	--- 0 --->
+<2, 0, 0, >	--- 2 --->
+<2, 0, 2, >	--- 1 --->
+<2, 2, 2, >	--- 0 --->
+<3, 2, 2, >	--- 2 --->
+<3, 2, 2, >	--- 1 --->
+<3, 2, 2, >
+```

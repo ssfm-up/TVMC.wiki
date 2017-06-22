@@ -104,13 +104,39 @@ Error path for not unknown formula with 3 predicates:
 ```
 
 ## 4 Philosophers
+| Predicates |   Bounds    | Overall Time  | Outcome |
+|:-----------|:-----------:|:-------------:|:------- |
+|     0      |    [0, 8]   |    6389ms     | Unknown |
+|           |    [8, ]   |    ---ms     |  |
+|           |    [, ]   |    ---ms     |     |
 
+Error path for unknown formula with 0 predicates:
+```
+<0, 0, 0, 0, >	--- 3 --->
+<0, 0, 0, 2, >	--- 1 --->
+<0, 2, 0, 2, >	--- 0 --->
+<2, 2, 0, 2, >	--- 2 --->
+<2, 2, 2, 2, >	--- 0 --->
+<3, 2, 2, 2, >	--- 3 --->
+<3, 2, 2, 2, >	--- 1 --->
+<3, 2, 2, 2, >	--- 2 --->
+<3, 2, 2, 2, >
+```
 
 ## 5 Philosophers
 
 
 ## 10 Philosophers
+| Predicates |   Bounds    | Overall Time  | Outcome |
+|:-----------|:-----------:|:-------------:|:------- |
+|     0      |    [0, ]   |    ---     | Unknown |
+|           |    [, ]   |    ---ms     |  |
+|           |    [, ]   |    ---ms     |     |
 
+Error path for unknown formula with 0 predicates:
+```
+
+```
 
 ## 20 Philosophers
 

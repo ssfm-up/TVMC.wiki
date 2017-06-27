@@ -1,10 +1,10 @@
 The preliminary results for the dining philosophers case study are as follows:
 
 | Experiment  | Final Bound | Overall Time  | Refinement Steps |
-|:-----------:|:-----------:|-------------:|:---------------- |
+|:-----------:|:-----------:|--------------:|:---------------- |
 |     2       |      5      |      3381ms   |                  |
 |     3       |      8      |      8742ms   |                  |
-|     4       |             |               |                  |
+|     4       |     11      |     36020ms   |                  |
 |     5       |             |               |                  |
 |     10      |             |               |                  |
 |     20      |             |               |                  |

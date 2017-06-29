@@ -2,10 +2,10 @@ The preliminary results for the dining philosophers case study are as follows:
 
 | Experiment  | Final Bound | Overall Time  | Refinement Steps |
 |:-----------:|:-----------:|--------------:|:---------------- |
-|     2       |      3      |      1128ms   |                  |
-|     3       |      5      |      2117ms   |                  |
-|     4       |           |        |                  |
-|     5       |             |               |                  |
+|     2       |      3      |     1128ms    |                  |
+|     3       |      5      |     2117ms    |                  |
+|     4       |      7      |     4688ms    |                  |
+|     5       |      9      |    12396ms    |                  |
 |     10      |             |               |                  |
 |     20      |             |               |                  |
 |     50      |             |               |                  |
@@ -32,14 +32,14 @@ The experiment starts with no predicates, yielding the following result:
 ## 4 Philosophers
 | Predicates |   Bounds    | Overall Time  | Outcome |
 |:-----------|:-----------:|:-------------:|:------- |
-|     0      |    [0, 8]   |    6389ms     | Unknown |
-|     4     |    [8, 11]   |    29631ms     | True |
+|     0      |    [0, 4]   |    1030ms     | Unknown |
+|     4      |    [4, 7]   |    3658ms     | True    |
 
 ## 5 Philosophers
 | Predicates |   Bounds    | Overall Time  | Outcome |
 |:-----------|:-----------:|:-------------:|:------- |
-|     0      |    [0, 9]   |    17791ms    | Unknown |
-|     5     |    [9, ]   |        |  |
+|     0      |    [0, 5]   |    1798ms     | Unknown |
+|     5     |    [5, 9]   |    10598ms     | True    |
 
 ## 10 Philosophers x
 | Predicates |   Bounds    | Overall Time  | Outcome |

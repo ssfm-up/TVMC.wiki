@@ -7,8 +7,8 @@ The preliminary results for the dining philosophers case study are as follows:
 |     4       |      7      |     4688ms    |                  |
 |     5       |      9      |    12396ms    |                  |
 |     6       |      11     |    38122ms    |                  |
-|     7       |            |        |                  |
-|     8       |            |        |                  |
+|     7       |      13     |   379944ms    |                  |
+|     8       |      15     |  4498248ms    |                  |
 |     9       |            |        |                  |
 |     10      |             |               |                  |
 |     20      |             |               |                  |
@@ -54,14 +54,14 @@ The experiment starts with no predicates, yielding the following result:
 ## 7 Philosophers
 | Predicates |   Bounds    | Overall Time  | Outcome |
 |:-----------|:-----------:|:-------------:|:------- |
-|     0      |    [1, 7]   |    ms     | Unknown |
-|     7     |    [7, ]   |    ms     | True    |
+|     0      |    [1, 7]   |    3916ms     | Unknown |
+|     7     |    [7, 13]   |    376028ms     | True    |
 
 ## 8 Philosophers
 | Predicates |   Bounds    | Overall Time  | Outcome |
 |:-----------|:-----------:|:-------------:|:------- |
-|     0      |    [1, 8]   |    ms     | Unknown |
-|     8     |    [8, ]   |    ms     | True    |
+|     0      |    [1, 8]   |    6438ms     | Unknown |
+|     8     |    [8, 15]   |    4491810ms     | True    |
 
 ## 9 Philosophers
 | Predicates |   Bounds    | Overall Time  | Outcome |

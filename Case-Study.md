@@ -13,7 +13,7 @@ The preliminary results for the dining philosophers case study are as follows:
 | 3 (Correct) |             |               |                  |
 
 # Faulty Examples
-
+Optimised runs marked with an x.
 ## 2 Philosophers
 
 The experiment starts with no predicates, yielding the following result:
@@ -166,18 +166,32 @@ Error path for not unknown with 5 predicates:
 ```
 ```
 
-## 10 Philosophers
+## 10 Philosophers x
 | Predicates |   Bounds    | Overall Time  | Outcome |
 |:-----------|:-----------:|:-------------:|:------- |
-|     0      |    [0, ]   |    ---     | Unknown |
-|           |    [, ]   |    ---ms     |  |
-|           |    [, ]   |    ---ms     |     |
+|     0      |    [0, 10]   |   67627ms    | Unknown |
+|     10     |    [10, ]   |    ---ms     | True |
 
 Error path for unknown formula with 0 predicates:
 ```
-
+<0, 0, 0, 0, 0, 0, 0, 0, 0, 0, >	--- 0 --->
+<1, 0, 0, 0, 0, 0, 0, 0, 0, 0, >	--- 7 --->
+<1, 0, 0, 0, 0, 0, 0, 0, 0, 0, >	--- 1 --->
+<1, 0, 0, 0, 0, 0, 0, 0, 0, 0, >	--- 4 --->
+<1, 0, 0, 0, 0, 0, 0, 0, 0, 0, >	--- 6 --->
+<1, 0, 0, 0, 0, 0, 0, 0, 0, 0, >	--- 8 --->
+<1, 0, 0, 0, 0, 0, 0, 0, 0, 0, >	--- 3 --->
+<1, 0, 0, 0, 0, 0, 0, 0, 0, 0, >	--- 5 --->
+<1, 0, 0, 0, 0, 0, 0, 0, 0, 0, >	--- 2 --->
+<1, 0, 0, 0, 0, 0, 0, 0, 0, 0, >	--- 9 --->
+<1, 0, 0, 0, 0, 0, 0, 0, 0, 0, >
 ```
-
+Error path for unknown with 10 predicates:
+```
+```
+Error path for not unknown with 10 predicates:
+```
+```
 ## 20 Philosophers
 
 

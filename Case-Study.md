@@ -140,7 +140,31 @@ Error path for not unknown with 4 predicates:
 <3, 3, 3, 3, (a = -1)=f, (b = -1)=f, (c = -1)=f, (d = -1)=f>
 ```
 ## 5 Philosophers
+| Predicates |   Bounds    | Overall Time  | Outcome |
+|:-----------|:-----------:|:-------------:|:------- |
+|     0      |    [0, 9]   |    17791ms    | Unknown |
+|     5     |    [9, ]   |        |  |
 
+Error path for unknown formula with 0 predicates:
+```
+<0, 0, 0, 0, 0, >	--- 2 --->
+<0, 0, 2, 0, 0, >	--- 4 --->
+<0, 0, 2, 0, 2, >	--- 1 --->
+<0, 2, 2, 0, 2, >	--- 3 --->
+<0, 2, 2, 2, 2, >	--- 0 --->
+<2, 2, 2, 2, 2, >	--- 0 --->
+<3, 2, 2, 2, 2, >	--- 3 --->
+<3, 2, 2, 2, 2, >	--- 4 --->
+<3, 2, 2, 2, 2, >	--- 1 --->
+<3, 2, 2, 2, 2, >	--- 2 --->
+<3, 2, 2, 2, 2, >
+```
+Error path for unknown with 5 predicates:
+```
+```
+Error path for not unknown with 5 predicates:
+```
+```
 
 ## 10 Philosophers
 | Predicates |   Bounds    | Overall Time  | Outcome |

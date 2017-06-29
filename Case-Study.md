@@ -169,7 +169,7 @@ Error path for not unknown with 5 predicates:
 ## 10 Philosophers x
 | Predicates |   Bounds    | Overall Time  | Outcome |
 |:-----------|:-----------:|:-------------:|:------- |
-|     0      |    [0, 10]   |   67627ms    | Unknown |
+|     0      |    [0, 10]   |   52862ms    | Unknown |
 |     10     |    [10, ]   |    ---ms     | True |
 
 Error path for unknown formula with 0 predicates:

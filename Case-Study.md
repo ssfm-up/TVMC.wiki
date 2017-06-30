@@ -66,22 +66,22 @@ The experiment starts with no predicates, yielding the following result:
 ## 9 Philosophers
 | Predicates |   Bounds    | Overall Time  | Outcome |
 |:-----------|:-----------:|:-------------:|:------- |
-|     0      |    [1, 9]   |    ms     | Unknown |
-|     9     |    [9, ]   |    ms     | True    |
+|     0      |    [1, 9]   |    14169ms     | Unknown |
+|     9     |    [9, 17]   |    ms     | True    |
 
-## 10 Philosophers x
+## 10 Philosophers
 | Predicates |   Bounds    | Overall Time  | Outcome |
 |:-----------|:-----------:|:-------------:|:------- |
-|     0      |    [1, 10]   |   52862ms    | Unknown |
-|     10     |    [10, ]   |    ---ms     | True |
+|     0      |    [1, 10]   |   60326ms    | Unknown |
+|     10     |    [10, 19]   |    ---ms     | True |
 
 # Correct Examples
 
 ## 2 Philosophers (Correct)
 | Predicates |   Bounds    | Overall Time  | Outcome |
 |:-----------|:-----------:|:-------------:|:------- |
-|     0      |    [1, ]   |         | Unknown |
-|     2      |   [, ]   |    --ms       | False   |
+|     0      |    [1, 2]   |    712ms     | Unknown |
+|     2      |   [2, 64]   |    --ms       | False   |
 
 ## 3 Philosophers (Correct)
 

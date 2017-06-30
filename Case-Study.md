@@ -9,11 +9,11 @@ The preliminary results for the dining philosophers case study are as follows:
 |     6       |      11     |    38122ms    |                  |
 |     7       |      13     |   379944ms    |                  |
 |     8       |      15     |  4498248ms    |                  |
-|     9       |            |        |                  |
-|     10      |             |               |                  |
+|     9       |      17     |        |                  |
+|     10      |      19     |               |                  |
 |     20      |             |               |                  |
 |     50      |             |               |                  |
-| 2 (Correct) |             |               |                  |
+| 2 (Correct) |       64    |   2361344ms        |                  |
 | 3 (Correct) |             |               |                  |
 
 # Faulty Examples
@@ -81,7 +81,7 @@ The experiment starts with no predicates, yielding the following result:
 | Predicates |   Bounds    | Overall Time  | Outcome |
 |:-----------|:-----------:|:-------------:|:------- |
 |     0      |    [1, 2]   |    712ms     | Unknown |
-|     2      |   [2, 64]   |    --ms       | False   |
+|     2      |   [2, 64]   |    2360632ms       | False   |
 
 ## 3 Philosophers (Correct)
 
